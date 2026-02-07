@@ -1,0 +1,2 @@
+# -UPI-Transaction-Failure-and-Risk-Pattern-Analysis-EDA-.
+Analyzed UPI transaction data to identify failure trends, high-risk banks, and peak failure months using Python and Pandas Performed data cleaning, feature engineering, and calculated failure rate to evaluate transaction reliability  Conducted bank-wise and month-wise exploratory data analysis to uncover risk patterns and performance gaps  
